@@ -1,6 +1,8 @@
 # Changelog
 
-## [Unreleased] (v1.0.0)
+## [Unreleased] (v3.0.0)
+
+- Align the Verifier SDK artifact version with OpenDID 3.0.
 
 ### 🚀 New Features
 - Server Verifier SDK

@@ -70,7 +70,7 @@ Libraries used in this project are organized into two main categories:
 1. **OpenDID Libraries**: These libraries are developed by the OpenDID project and are available in the [libs folder](source/did-verifier-sdk-server/libs). They include:
 
    - `did-core-sdk-server-2.0.0.jar`
-   - `did-crypto-sdk-server-2.0.0.jar`
+   - `did-crypto-sdk-server-3.0.0.jar`
    - `did-datamodel-sdk-server-2.0.0.jar`
    - `did-zkp-sdk-server-2.0.1.jar`
    - `did-common-sdk-server-3.0.0.jar`

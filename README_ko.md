@@ -69,7 +69,7 @@ did-verifier-sdk-server
 1. **OpenDID 라이브러리**: 이 라이브러리들은 OpenDID 프로젝트에서 개발한 라이브러리로, [libs 폴더](source/did-verifier-sdk-server/libs)에 있습니다. 포함된 라이브러리는 다음과 같습니다.
 
    - `did-core-sdk-server-2.0.0.jar`
-   - `did-crypto-sdk-server-2.0.0.jar`
+   - `did-crypto-sdk-server-3.0.0.jar`
    - `did-datamodel-sdk-server-2.0.0.jar`
    - `did-zkp-sdk-server-2.0.1.jar`
    - `did-common-sdk-server-3.0.0.jar`

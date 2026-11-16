@@ -19,18 +19,18 @@ Generate a JAR file using the Gradle Wrapper of this SDK project.
 ```bash
 ./gradlew jar
 ```
-2. Once the execution is complete, the file `did-verifier-sdk-server-1.0.0.jar` will be generated in the `build/libs` folder.
+2. Once the execution is complete, the file `did-verifier-sdk-server-3.0.0.jar` will be generated in the `build/libs` folder.
 
 <br>
 
 ## How to Apply SDK
-1. Copy `did-verifier-sdk-server-1.0.0.jar` and the OpenDID SDK libraries in the [libs](libs) folder to the `libs` folder of the app project.
+1. Copy `did-verifier-sdk-server-3.0.0.jar` and the OpenDID SDK libraries in the [libs](libs) folder to the `libs` folder of the app project.
 2. Add the following dependencies to the `build.gradle` file of the app project.
 
 ```groovy
-    implementation files('libs/did-verifier-sdk-server-1.0.0.jar')
+    implementation files('libs/did-verifier-sdk-server-3.0.0.jar')
     implementation files('libs/did-core-sdk-server-2.0.0.jar')
-    implementation files('libs/did-crypto-sdk-server-2.0.0.jar')
+    implementation files('libs/did-crypto-sdk-server-3.0.0.jar')
     implementation files('libs/did-datamodel-sdk-server-2.0.0.jar')
     implementation files('libs/did-zkp-sdk-server-2.0.1.jar')
     implementation files('libs/did-common-sdk-server-3.0.0.jar')
